@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "N1",
+      "line_start": 4,
+      "line_end": 4,
+      "type": "statement",
+      "description": "add method return - WILL BE COVERED"
+    },
+    {
+      "id": "N2",
+      "line_start": 8,
+      "line_end": 8,
+      "type": "branch",
+      "description": "divide by zero check - WILL BE COVERED"
+    },
+    {
+      "id": "N3",
+      "line_start": 9,
+      "line_end": 9,
+      "type": "exception",
+      "description": "throw exception - WILL NOT BE COVERED (tests don't trigger this)"
+    },
+    {
+      "id": "N4",
+      "line_start": 11,
+      "line_end": 11,
+      "type": "statement",
+      "description": "normal divide return - WILL BE COVERED"
+    },
+    {
+      "id": "N5",
+      "line_start": 15,
+      "line_end": 15,
+      "type": "statement",
+      "description": "multiply return - WILL NOT BE COVERED (no test calls multiply)"
+    }
+  ]
+}

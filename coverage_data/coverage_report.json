@@ -1,0 +1,15 @@
+{
+  "total_nodes": 5,
+  "covered_nodes": 3,
+  "uncovered_nodes": 2,
+  "coverage_percentage": 60.0,
+  "covered_node_list": [
+    "N1",
+    "N2",
+    "N4"
+  ],
+  "uncovered_node_list": [
+    "N3",
+    "N5"
+  ]
+}
